@@ -32,7 +32,7 @@ export default function summarizeSales({ includeRecommendations = true }: InferS
             กำไรสุทธิ: xx บาท
             อัตรากำไร: xx
         
-        4. ให้วิเคราะห์ และให้คำแนะนำ
+        4. ให้วิเคราะห์ ${includeRecommendations ? "และให้คำแนะนำ" : ""}
     `
   }
 }
