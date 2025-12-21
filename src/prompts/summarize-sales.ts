@@ -4,7 +4,7 @@ import { type InferSchema, type PromptMetadata } from "xmcp";
 // Define the schema for prompt parameters
 export const schema = {
   includeRecommendations: z
-    .boolean()
+    .coerce.boolean()
     .default(true)
     .describe("ต้องการวิเคราะห์และให้คำแนะนำเพิ่มเติมหรือไม่"),
 };
@@ -32,7 +32,7 @@ export default function summarizeSales(
         ขั้นตอน (ต้องทำตามลำดับ):
 
         1) อ่านคู่มือรายงานการขายประจำวัน
-          จาก Resources: docs://sales-report-guid
+          จาก Resources: docs://sales-report-guide
 
         2) เรียกใช้เครื่องมือ get_today_sales
           เพื่อดึงข้อมูล:
