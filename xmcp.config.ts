@@ -26,8 +26,8 @@ const config: XmcpConfig = {
     tools: "./src/tools",
     // prompts: "./src/prompts",
     prompts: false,
-    // resources: "./src/resources",
-    resources: false
+    resources: "./src/resources",
+    // resources: false
   }
 };
 
