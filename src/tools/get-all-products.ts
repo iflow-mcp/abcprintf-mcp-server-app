@@ -1,5 +1,4 @@
-import { InferSchema, ToolMetadata } from 'xmcp';
-import { z } from 'zod';
+import { ToolMetadata } from 'xmcp';
 
 const baseUrl = 'https://backend.codingthailand.com';
 
@@ -10,7 +9,7 @@ export const metadata: ToolMetadata = {
         title: "ดึงข้อมูลสินค้าทั้งหมด",
         readOnlyHint: true,
         destructiveHint: false,
-        idempotentHint: false
+        idempotentHint: true
     }
 };
 
