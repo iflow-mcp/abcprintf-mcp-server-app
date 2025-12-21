@@ -2,9 +2,9 @@ import { z } from "zod";
 import { type InferSchema, type PromptMetadata } from "xmcp";
 
 // Define the schema for prompt parameters
-// export const schema = {
-//   code: z.string().describe("The code to review"),
-// };
+export const schema = {
+  includeRecommendations: z.boolean().describe("ต้องการวิเคราะห์และให้คำแนะนำหรือไม่ (default: true)"),
+};
 
 // Define prompt metadata
 export const metadata: PromptMetadata = {
@@ -15,7 +15,7 @@ export const metadata: PromptMetadata = {
 };
 
 // Prompt implementation
-export default function summarizeSales() {
+export default function summarizeSales({ includeRecommendations = true }: InferSchema<typeof schema>) {
   return {
     type: "text",
     text: `คุณมีหน้าที่สรุปยอดขาย พร้อมทั้งวิเคราะห์แนวโน้มและให้คำแนะนำ
