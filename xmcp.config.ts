@@ -24,8 +24,8 @@ const config: XmcpConfig = {
   http: true,
   paths: {
     tools: "./src/tools",
-    // prompts: "./src/prompts",
-    prompts: false,
+    prompts: "./src/prompts",
+    // prompts: false,
     resources: "./src/resources",
     // resources: false
   }
